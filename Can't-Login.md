@@ -1,4 +1,4 @@
-# To fix this (Option 1)
+# To fix this
 
 1. Obtain a USB installation of Windows 10.
 2. Copy [this .pri file](https://files.gitter.im/PFCKrutonium/Windows-10-Login-Background-Changer/GPSW/Windows.UI.Logon.pri) to the root of your USB drive.
