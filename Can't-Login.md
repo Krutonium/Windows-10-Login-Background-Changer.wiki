@@ -12,18 +12,16 @@
 
 # To fix this
 
-1. [Obtain a USB installation of Windows 10.](http://www.microsoft.com/en-us/software-download/windows10)
-2. Boot from the USB drive on your computer.
-3. Click on "Repair your computer"
-4. Go to Troubleshoot > Advanced Options > Command Prompt
-5. Type in `echo list volume | diskpart` and find your Windows drive letter, **_NOT_** your USB drive letter.
-6. Type in `cd [windrive]:\Windows\SystemResources\Windows.UI.Logon\`
+1. While booting Windows, hold down Shift+F10
+2. Click Next > Repair your computer > Troubleshoot > Advanced Options > Command Prompt
+3. Type in `echo list volume | diskpart` and find your Windows drive letter.
+4. Type in `cd [windrive]:\Windows\SystemResources\Windows.UI.Logon\`
  * [windrive] would be your Windows drive letter (lowercase).
-7. Type in `[windrive]:`
+5. Type in `[windrive]:`
  * [windrive] would be your Windows drive letter (lowercase).
-8. Type in `del Windows.UI.Logon.pri`
+6. Type in `del Windows.UI.Logon.pri`
  * [windrive] would be your Windows drive letter (lowercase).
-9. Type in `copy Windows.UI.Logon.pri.bak Windows.UI.Logon.pri`
+7. Type in `copy Windows.UI.Logon.pri.bak Windows.UI.Logon.pri`
  * [windrive] would be your Windows drive letter (lowercase).
-10. Reboot into Windows and login.
+8. Reboot into Windows and login.
  * Notice that I said "login"? :stuck_out_tongue_winking_eye:
