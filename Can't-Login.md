@@ -8,7 +8,7 @@
 * **[Issue after applying settings with new cummulative update installed](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/102)**
 * **[Complet crash using on multie desktop setup](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/103)**
 * **[Screen flickers after changing background](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/15)**
-* **[Disabling the username/profile pic, while leaving the password box enable, can force Windows in a login screen loop](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/125)
+* **[Disabling the username/profile pic, while leaving the password box enable, can force Windows in a login screen loop](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/125)**
 
 # To fix this
 
