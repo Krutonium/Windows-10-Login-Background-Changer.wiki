@@ -13,15 +13,22 @@
 # To fix this
 
 1. While booting Windows, hold down Shift+F10
+
 2. Click Next > Repair your computer > Troubleshoot > Advanced Options > Command Prompt
+
 3. Type in `echo list volume | diskpart` and find your Windows drive letter.
-4. Type in `cd [windrive]:\Windows\SystemResources\Windows.UI.Logon\`
- * [windrive] would be your Windows drive letter (lowercase).
+
+4. Type in `cd [win]:\Windows\SystemResources\Windows.UI.Logon\`
+ * [win] would be your Windows drive letter (lowercase).
+
 5. Type in `[windrive]:`
- * [windrive] would be your Windows drive letter (lowercase).
+ * [win] would be your Windows drive letter (lowercase).
+
 6. Type in `del Windows.UI.Logon.pri`
- * [windrive] would be your Windows drive letter (lowercase).
+ * [win] would be your Windows drive letter (lowercase).
+
 7. Type in `copy Windows.UI.Logon.pri.bak Windows.UI.Logon.pri`
- * [windrive] would be your Windows drive letter (lowercase).
+ * [win] would be your Windows drive letter (lowercase).
+
 8. Reboot into Windows and login.
  * Notice that I said "login"? :stuck_out_tongue_winking_eye:
