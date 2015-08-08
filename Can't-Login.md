@@ -12,4 +12,4 @@
 8. Type in `del Windows.UI.Logon.pri`
 9. Type in `copy Windows.UI.Logon.pri.bak Windows.UI.Logon.pri`
 10. Reboot into Windows and Login.
- * Note how I said login :stuck_out_tongue_winking_eye: 
+ * Note how I said login :stuck_out_tongue_winking_eye:
