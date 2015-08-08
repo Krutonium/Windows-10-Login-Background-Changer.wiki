@@ -17,7 +17,7 @@
 3. Type in `echo list volume | diskpart` and find your Windows drive letter.
 4. Type in `cd [win]:\Windows\SystemResources\Windows.UI.Logon\`
  * [win] would be your Windows drive letter (lowercase).
-5. Type in `[windrive]:`
+5. Type in `[win]:`
  * [win] would be your Windows drive letter (lowercase).
 6. Type in `del Windows.UI.Logon.pri`
  * [win] would be your Windows drive letter (lowercase).
