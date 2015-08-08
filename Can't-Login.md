@@ -18,7 +18,7 @@
 4. Go to Troubleshoot > Advanced Options > Command Prompt
 5. Type in `echo list volume | diskpart` and find your Windows drive letter, **_NOT_** your USB drive letter.
 6. Type in `cd [windrive]:\Windows\SystemResources\Windows.UI.Logon\`
-* [windrive] would be your Windows drive letter (lowercase).
+ * [windrive] would be your Windows drive letter (lowercase).
 7. Type in `[windrive]:`
  * [windrive] would be your Windows drive letter (lowercase).
 8. Type in `del Windows.UI.Logon.pri`
