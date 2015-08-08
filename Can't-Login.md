@@ -15,12 +15,12 @@
 2. Boot from the USB drive on your computer.
 3. Click on "Repair your computer"
 4. Go to Troubleshoot > Advanced Options > Command Prompt
-5. Type in `echo list volume | diskpart` and find your Windoes install drive letter.
+5. Type in `echo list volume | diskpart` and find your Windows drive letter.
 6. Type in `[windrive]:`
- * [windrive] would be your windows install drive letter
+ * [windrive] would be your Windows drive letter.
 7. Type in `cd [windrive]:\Windows\SystemResources\Windows.UI.Logon\`
- * [windrive] would be your windows install drive letter
+ * [windrive] would be your Windows drive letter.
 8. Type in `del Windows.UI.Logon.pri`
 9. Type in `copy Windows.UI.Logon.pri.bak Windows.UI.Logon.pri`
-10. Reboot into Windows and Login.
- * Note how I said login :stuck_out_tongue_winking_eye:
+10. Reboot into Windows and login.
+ * Notice that I said "login"? :stuck_out_tongue_winking_eye:
