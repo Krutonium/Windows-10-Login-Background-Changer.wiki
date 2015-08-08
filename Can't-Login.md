@@ -1,6 +1,6 @@
 # To fix this (Method 1)
 
-1. Obtain a USB installation of Windows 10.
+1. [Obtain a USB installation of Windows 10.](http://www.microsoft.com/en-us/software-download/windows10)
 2. Copy [this .pri file](https://files.gitter.im/PFCKrutonium/Windows-10-Login-Background-Changer/GPSW/Windows.UI.Logon.pri) to the root of your USB drive.
 3. Boot from the USB drive on your computer.
 4. Click on "Repair your computer"
