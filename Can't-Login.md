@@ -16,6 +16,8 @@
 
 # To fix this
 
+**[Video tutorial for those who don't like to read by @darth62969](https://www.youtube.com/watch?v=J79ihzOKQLU)**
+
 1. While booting Windows, hold down Shift+F10
 2. Click Next > Repair your computer > Troubleshoot > Advanced Options > Command Prompt
 3. Type in `echo list volume | diskpart` and find your Windows drive letter.
