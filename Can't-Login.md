@@ -11,6 +11,8 @@
 * **[Disabling the username/profile pic, while leaving the password box enable, can force Windows in a login screen loop](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/125)**
 * **[Release 1.0.2.0 Screen Flashing Error](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/127)**
 * **[Login screen is broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/131)**
+* **[Screen flickers](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/133)**
+* **[Screen flashing error](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/134)**
 
 # To fix this
 
