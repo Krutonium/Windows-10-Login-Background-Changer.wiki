@@ -9,6 +9,7 @@
 * **[Complet crash using on multie desktop setup](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/103)**
 * **[Screen flickers after changing background](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/106)**
 * **[Disabling the username/profile pic, while leaving the password box enable, can force Windows in a login screen loop](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/125)**
+* **[Release 1.0.2.0 Screen Flashing Error](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/127)
 
 # To fix this
 
