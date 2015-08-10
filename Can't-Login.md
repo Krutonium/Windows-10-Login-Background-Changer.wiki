@@ -20,9 +20,9 @@
 
 # To fix this
 
-**[Video tutorial for those who don't like to read by @darth62969](https://www.youtube.com/watch?v=J79ihzOKQLU)**
+**[Video tutorial for those who don't like to read by](https://www.youtube.com/watch?v=J79ihzOKQLU) [@darth62969](https://github.com/darth62969)**
 
-**[Video tutorial for those who don't like to read by @Syrexide](https://www.youtube.com/watch?v=W_eHZZW1ung)**
+**[Video tutorial for those who don't like to read by](https://www.youtube.com/watch?v=W_eHZZW1ung)  [@Syrexide](https://github.com/Syrexide)**
 
 1. While booting Windows, force restart your computer three times.
  * To force restart, hold down your power button until the computer shuts down. Then turn on your computer again.
