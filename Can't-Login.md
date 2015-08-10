@@ -21,6 +21,7 @@
 # To fix this
 
 **[Video tutorial for those who don't like to read by @darth62969](https://www.youtube.com/watch?v=J79ihzOKQLU)**
+
 **[Video tutorial for those who don't like to read by @Syrexide](https://www.youtube.com/watch?v=W_eHZZW1ung)**
 
 1. While booting Windows, force restart your computer three times.
