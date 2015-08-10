@@ -22,8 +22,9 @@
 
 **[Video tutorial for those who don't like to read by @darth62969](https://www.youtube.com/watch?v=J79ihzOKQLU)**
 
-1. While booting Windows, hold down Shift+F10
-2. Click Next > Repair your computer > Troubleshoot > Advanced Options > Command Prompt
+1. While booting Windows, force restart your computer three times.
+ * To force restart, hold down your power button until the computer shuts down. Then turn on your computer again.
+2. Click Advanced Options > Troubleshoot > Advanced Options > Command Prompt
 3. Type in `echo list volume | diskpart` and find your Windows drive letter.
 4. Type in `cd [win]:\Windows\SystemResources\Windows.UI.Logon\`
  * [win] would be your Windows drive letter (lowercase).
