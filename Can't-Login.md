@@ -15,8 +15,10 @@
 * **[Screen flashing error](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/134)**
 * **[Login screen is broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/135)**
 * **[Login screen is broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/140)**
-* **[Login screen is broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/142)**
 * **[Windows 10 is screwed up.](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/141)**
+* **[Login screen is broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/142)**
+* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/166)**
+* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/168)**
 
 # To fix this
 
