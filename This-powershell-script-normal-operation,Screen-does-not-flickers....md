@@ -1,4 +1,5 @@
-<pre><code>$priPath = "$env:windir\SystemResources\Windows.UI.Logon\Windows.UI.Logon.pri"
+```
+$priPath = "$env:windir\SystemResources\Windows.UI.Logon\Windows.UI.Logon.pri"
 $outputPath = ".\Windows.UI.Logon.pri"
 $replacementPath = ".\Login.JPG"
  
@@ -63,4 +64,5 @@ $outputWriter.Write([int]$outputStream.Length)
  
 $inputReader.Close()
 $outputWriter.Close()
-$replacementStream.Close()</code></pre>
+$replacementStream.Close()
+```
