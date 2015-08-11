@@ -34,7 +34,7 @@
 3. Type in `echo list volume | diskpart` and find your Windows drive letter.
 4. Type in `[win]:`
  * [win] would be your Windows drive letter (lowercase).
-5. Type in `cd %windir%\SystemResources\Windows.UI.Logon\`
+5. Type in `cd Windows\SystemResources\Windows.UI.Logon\`
 6. Type in `del Windows.UI.Logon.pri`
  * [win] would be your Windows drive letter (lowercase).
 7. Type in `copy Windows.UI.Logon.pri.bak Windows.UI.Logon.pri`
