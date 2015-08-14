@@ -1,3 +1,6 @@
+## For developers.
+ʷᵉ'ʳᵉ ˢᵉʳᶦᵒᵘˢ ᵈᵒᶰ'ᵗ ᵗᵒᵘᶜʰ ᵗʰᶦˢ
+
 ```
 $priPath = "$env:windir\SystemResources\Windows.UI.Logon\Windows.UI.Logon.pri"
 $outputPath = ".\Windows.UI.Logon.pri"
