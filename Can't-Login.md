@@ -24,6 +24,9 @@
 * **[Login Screen is Broken - Upload the .bak possibly?](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/173)**
 * **[Login Screen Broke](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/174)**
 * **[Login screen broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/188)**
+* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/190)**
+* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/191)**
+* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/192)**
 
 # To fix this
 
