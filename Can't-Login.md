@@ -1,4 +1,5 @@
 # Examples
+<sup>⁽ᵗᵒᵒ ᵐᵃᶰʸ ᵒᶠ ᵗʰᵉᵐ⁾</sup>
 
 * **[Black Screen Death after third try](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/15)**
 * **[Lock screen keeps swiping up](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/39)**
