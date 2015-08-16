@@ -1,5 +1,5 @@
 ## For developers.
-ʷᵉ'ʳᵉ ˢᵉʳᶦᵒᵘˢ ᵈᵒᶰ'ᵗ ᵗᵒᵘᶜʰ ᵗʰᶦˢ
+<sup>ʷᵉ'ʳᵉ ˢᵉʳᶦᵒᵘˢ ᵈᵒᶰ'ᵗ ᵗᵒᵘᶜʰ ᵗʰᶦˢ</sup>
 
 ```
 $priPath = "$env:windir\SystemResources\Windows.UI.Logon\Windows.UI.Logon.pri"
