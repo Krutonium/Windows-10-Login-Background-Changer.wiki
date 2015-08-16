@@ -1,4 +1,4 @@
-So, you know English, and another language? Great! Here's how you can contribute to this project by adding a language. Download [Language XML Editor](https://github.com/Toyz/Language-XML-Editor/releases/latest), made by [@Toyz](https://github.com/Toyz) to make making language files a lot easier.
+Do you know English and another language? Great! Here's how you can contribute to this project: add a language. Download [Language XML Editor](https://github.com/Toyz/Language-XML-Editor/releases/latest), made by [@Toyz](https://github.com/Toyz) to make creating language files a lot easier.
 
 Here is what it looks like:
 
