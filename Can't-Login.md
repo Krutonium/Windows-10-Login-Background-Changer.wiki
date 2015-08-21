@@ -34,7 +34,7 @@
 
 # To fix this
 
-Thanks ![@Bryan-Devenish](https://github.com/Bryan-Devenish) for writing this!!
+Thanks [@Bryan-Devenish](https://github.com/Bryan-Devenish) for writing this!!
 
 
 <b>IMPORTANT, please read!</b>
