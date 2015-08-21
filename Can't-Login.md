@@ -1,37 +1,3 @@
-# Examples
-<sup>⁽ᵗᵒᵒ ᵐᵃᶰʸ ᵒᶠ ᵗʰᵉᵐ⁾</sup>
-
-* **[Black Screen Death after third try](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/15)**
-* **[Lock screen keeps swiping up](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/39)**
-* **[Black screen error](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/56)**
-* **[Black Lock Screen After KB3081424 Update](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/98)**
-* **[KB3081424 Update After login screen failure](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/101)**
-* **[Issue after applying settings with new cummulative update installed](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/102)**
-* **[Complet crash using on multie desktop setup](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/103)**
-* **[Screen flickers after changing background](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/106)**
-* **[Disabling the username/profile pic, while leaving the password box enable, can force Windows in a login screen loop](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/125)**
-* **[Release 1.0.2.0 Screen Flashing Error](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/127)**
-* **[Login screen is broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/131)**
-* **[Screen flickers](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/133)**
-* **[Screen flashing error](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/134)**
-* **[Login screen is broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/135)**
-* **[Login screen is broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/140)**
-* **[Windows 10 is screwed up.](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/141)**
-* **[Login screen is broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/142)**
-* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/166)**
-* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/168)**
-* **[lock Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/170)**
-* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/171)**
-* **[Login Screen is Broken - Upload the .bak possibly?](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/173)**
-* **[Login Screen Broke](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/174)**
-* **[Login screen broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/188)**
-* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/190)**
-* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/191)**
-* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/192)**
-* **[Login Screen is Broken](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/207)**
-* **[Login Screen Broken on One Machine, Not the Other, Using Same Image, Version, Windows ISO](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/209)**
-* **[Thanks for not allowing me enter in my computer](https://github.com/PFCKrutonium/Windows-10-Login-Background-Changer/issues/222)**
-
 # To fix this
 
 Thanks [@Bryan-Devenish](https://github.com/Bryan-Devenish) for writing this!!
