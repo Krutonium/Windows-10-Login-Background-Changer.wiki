@@ -34,6 +34,9 @@
 
 # To fix this
 
+Thanks @Bryan-Devenish for writing this!!
+
+
 <b>IMPORTANT, please read!</b>
 Now before you begin attempting to use this guide to fix your computer, please follow this at your own discretion. Please give the entire guide a proper read over, before committing to these steps. As this might not work for everyone's computer/laptop. But as for me, this is how I fixed my issue in regards to having a missing .bak file.
 
