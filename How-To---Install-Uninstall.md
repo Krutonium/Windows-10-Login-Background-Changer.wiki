@@ -1,4 +1,4 @@
-**First thing we need to say is that you don't *install* the program. It is very easy to get it up and running.**
+**First thing we need to say is that you don't *install* the program you only extract and run it, so it is very easy to get it up and running.**
 
 **note:** this is for the GUI application only. 
 ##Install
