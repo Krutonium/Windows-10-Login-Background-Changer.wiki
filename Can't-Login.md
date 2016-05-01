@@ -7,6 +7,7 @@ Thanks [@Bryan-Devenish](https://github.com/Bryan-Devenish) for writing this!!
 Now before you begin attempting to use this guide to fix your computer, please follow this at your own discretion. Please give the entire guide a proper read over, before committing to these steps. As this might not work for everyone's computer/laptop. But as for me, this is how I fixed my issue in regards to having a missing .bak file.
 
 ![divider 2](https://cloud.githubusercontent.com/assets/9061213/9234132/e10c837e-412e-11e5-831f-6a68d9b08337.png)
+
 <b>Part one -</b> "Determine whether you have the .bak file or not."
 
 <b>Step 1:</b>
@@ -24,9 +25,13 @@ Once loaded, you'll need to figure out which partition contains your Windows Fil
 <b>Type in the following command lines once you know where your Windows is installed, to find where the .bak might be on your Windows drive:</b>
 
 <b>1.</b> echo list volume | diskpart
+
 <b>2.</b> c: <b>(Replace "c" everytime with whatever partition your Windows is installed on)</b>
+
 <b>3.</b> CD c:\Windows\SystemResources\Windows.UI.Logon\ <b>(Press Enter)</b>
+
 <b>4.</b> DIR <b>(Add DIR on the end of the new line that appears)</b>
+
 <b>5. After entering DIR, you'll see the contents of this folder where the .pri and .bak should be.</b> If you only see the .pri and no .bak continue on with this guide.
 
 <b>Note -</b> If you don't have the <b>|</b> & <b> \ </b> keys like me. Hold Alt and press the following codes with the right numberpad on your keyboard.
@@ -56,6 +61,7 @@ This will remove everything by completely resetting your Windows and will offer 
 
 <b>Note -</b> It might ask you to login into your Microsoft account, simply login and click reset.
 ![divider](https://cloud.githubusercontent.com/assets/9061213/9232339/08e5c0cc-4125-11e5-9704-32257a326938.png)
+
 Once you're done choosing, you should see your computer restarting and the Windows Logo should appear. Let it reset your PC and within no time you should be back at a functional login screen. But it's very important <b>NOT TO UPDATE</b> your Windows at this time. As you're still at risk of the bug returning.
 
 ![divider 2](https://cloud.githubusercontent.com/assets/9061213/9234464/dd3d710c-4130-11e5-8034-f43d81f095ac.png)
@@ -106,6 +112,7 @@ Or try,
 
 <b>Note - </b> See Part 1, Option 2 to figure out how to find your Windows Partition letter.
 ![divider](https://cloud.githubusercontent.com/assets/9061213/9233566/b1642b7a-412b-11e5-922d-69771fc533ed.png)
+
 Now once you've followed the steps from either the video or text example, you should now be able login, complete all windows update, restart you computer and then still be able to login. You should be all good to go from here on out! Congrats! :D 
 ![divider](https://cloud.githubusercontent.com/assets/9061213/9233805/049c749a-412d-11e5-9943-2c08c6e1af2e.png)
 
@@ -117,6 +124,7 @@ Now in the event of the recovery options menu not loading after 3+ hard resets, 
 By pressing F12 (That's for my system, might not be the same for you) my screen shows a very basic menu with all my drives listed. Look for the one labeled as Disk or USB and press enter on it (Navigate to it by using the arrow keys). This will restart your system and it'll attempt to load the installation boot media you created earlier and you'll be presented with a screen like this:
 
 ![repair](https://cloud.githubusercontent.com/assets/9061213/9233886/8fc1004a-412d-11e5-9002-7dc929dd53e7.png)
+
 <b>Yes I know it says Windows 8, but the Windows 10 has the exact same layout</B>
 ![divider](https://cloud.githubusercontent.com/assets/9061213/9233928/bb24da36-412d-11e5-88bf-c6144bc28c54.png)
 
